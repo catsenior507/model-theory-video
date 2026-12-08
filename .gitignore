@@ -1,0 +1,6 @@
+*.mp4
+*.mov
+.drawai-motion/
+media/
+__pycache__/
+*.pyc
